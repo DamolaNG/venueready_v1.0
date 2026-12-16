@@ -71,6 +71,9 @@ fi
 echo "  Installing packages for this project and both courses"
 uv pip install --python "$PYTHON" -e "${PROJECT}[dev]" -r "$LESSONS/requirements.txt" -r "$GPT_BOOK/requirements.txt" \
   || stop "Some Python packages did not install." "Check your internet connection and run this script again."
+# macOS can mark the link to our own code as hidden, and Python ignores hidden links. Unhide it.
+chflags nohidden "$ENVIRONMENT"/lib/python3.12/site-packages/*.pth \
+  || stop "Python's link to our code is hidden." "Send Claude this message."
 good "packages installed"
 
 heading 5/8 "Ollama, the program that runs the AI models"
