@@ -45,7 +45,22 @@ downloads the latest version, then creates today's branch. `&&` means "if that w
 git checkout day/YYYY-MM-DD
 ```
 
-## 3. Do the tickets in order
+## 3. Keep your board up to date
+
+The [project board](https://github.com/users/DamolaNG/projects/3) shows every ticket as a card. It is the only board we
+use. Drag a card when its work changes:
+
+| Column | When to use it |
+| --- | --- |
+| Todo | You haven't started |
+| In progress | You're working on it now. Keep this to one or two cards |
+| In review | You've pushed it and it's waiting for the 20:10 review |
+| Done | The ticket is closed or merged. The card should move here by itself. If it doesn't, drag it |
+
+**At the start of each sprint,** open the Sprints view and replace its filter with the one in the kickoff message. Then
+click **Save**. If a new ticket isn't on the board, open the ticket and choose the project under **Projects** on the right.
+
+## 4. Do the tickets in order
 
 **Explainer (priority 0).** Read `learn/day-XX.md`, tick the box on the issue and close it.
 
@@ -89,7 +104,7 @@ Paste the passing test output on the pull request as a comment. That is your pro
 
 **Study (priority 3).** Write your answers in `study/day-XX.md`, in your own words. Wrong answers are useful too.
 
-## 4. Write your daily report
+## 5. Write your daily report
 
 ```bash
 make report
@@ -111,7 +126,7 @@ git commit -m "Report: Day X"
 git push
 ```
 
-## 5. Check before 20:00
+## 6. Check before 20:00
 
 ```bash
 git status
@@ -119,7 +134,7 @@ git status
 
 **You should see** `nothing to commit, working tree clean`. If it also says `Your branch is ahead`, run `git push`.
 
-## 6. After the review
+## 7. After the review
 
 Read the review on your pull request. When it says you can, click **Merge pull request**, then **Delete branch**.
 Merging puts your work into `main`, and only you do it. Never commit straight to `main`.
