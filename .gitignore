@@ -14,3 +14,6 @@ __pycache__/
 # Files our own code produces
 data/processed/
 data/chroma/
+
+# Official PDFs: ./scripts/setup.sh downloads them from GOV.UK
+data/raw/*.pdf

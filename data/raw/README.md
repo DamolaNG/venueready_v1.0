@@ -1,7 +1,8 @@
 # Official documents
 
 `./scripts/setup.sh` downloads six PDFs from GOV.UK into this folder. The list of files and addresses is in
-[`scripts/sources.txt`](../../scripts/sources.txt). You add the PDFs to Git as part of Day 1.
+[`scripts/sources.txt`](../../scripts/sources.txt). The PDFs stay on your
+computer and are not uploaded to this repo, so anyone who wants them runs the setup script.
 
 They are Crown copyright, from the
 [Home Office guidance page](https://www.gov.uk/government/publications/the-terrorism-protection-of-premises-act-2025)
