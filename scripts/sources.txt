@@ -1,0 +1,7 @@
+# Official documents, one per line: file name | web address
+01_statutory_guidance.pdf | https://assets.publishing.service.gov.uk/media/6a7599ba3a690e9ef0ea6d16/Web_accessible_PDF_-_Terrorism__Protection_of_Premises__Act_2025_Stat_Guidance_CORRECTED.pdf
+02_supplement_a_counting_people.pdf | https://assets.publishing.service.gov.uk/media/69d7c689eff9f7b7e0b3d26d/Web_accessible_-_Terrorism__Protection_of_Premises__Act_2025_-_Non-statutory_Supplementary_Document_A.pdf
+03_supplement_b_scope_examples.pdf | https://assets.publishing.service.gov.uk/media/69d7c6afeff9f7b7e0b3d26e/Web_accessible_-_Terrorism__Protection_of_Premises__Act_2025_-_Non-statutory_Supplementary_Document_B.pdf
+04_supplement_c_further_resources.pdf | https://assets.publishing.service.gov.uk/media/6a7c836c24cc3b8ca3fd9876/Web_accessible_-_Terrorism__Protection_of_Premises__Act_2025_-_Non-statutory_Supplementary_Document_C_CORRECTED.pdf
+05_notification_guidance.pdf | https://assets.publishing.service.gov.uk/media/6a54a9302467584757371da1/260703_-_Terrorism__Protection_of_Premises__Act_2025_-_Guidance_-_Notification_Requirement.pdf
+06_principal_use_guidance.pdf | https://assets.publishing.service.gov.uk/media/6aa2d1675f6e942efe37f136/GOV.UK_TPOP_Principal_Use_Guidance.pdf
