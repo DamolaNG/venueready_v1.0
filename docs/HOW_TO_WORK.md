@@ -6,14 +6,14 @@ Keep this page open while you work. Type commands in the Terminal app: press Cmd
 
 | Time | What happens |
 | --- | --- |
-| 12:00 to 13:00 | CS50P |
-| 13:01 | Standup in Slack. Reply by 13:20: yesterday, today, blockers |
-| 13:26 | Today's tickets and explainer arrive |
-| 13:30 to 15:30 | Main session. The last 10 minutes are for your daily report |
+| 09:30 to 12:00 | CS50P |
+| 12:30 | Standup in Slack. Reply by 12:50: yesterday, today, blockers |
+| 12:56 | Today's tickets and explainer arrive |
+| 13:00 to 15:00 | Main session. The last 10 minutes are for your daily report |
 | By 20:00 | Push your work |
 | 20:10 | Code review |
 
-On a sprint's first day, the kickoff is at 12:45. On its last day, the sprint review is at 20:40.
+On a sprint's first day, the kickoff is at 12:15. On its last day, the sprint review is at 20:40.
 
 ## 1. Open the project
 
@@ -141,7 +141,7 @@ Merging puts your work into `main`, and only you do it. Never commit straight to
 
 ## CS50P
 
-CS50P has its own hour and one ticket per sprint. Watch the lecture on the
+CS50P has its own time, 09:30 to 12:00, and one ticket per sprint. Watch the lecture on the
 [course site](https://cs50.harvard.edu/python), then solve problems in [cs50.dev](https://cs50.dev), CS50's editor in
 your browser. `check50` tests your answer and `submit50` hands it in.
 
