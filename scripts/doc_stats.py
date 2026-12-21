@@ -14,7 +14,7 @@ DOCUMENTS = Path(__file__).resolve().parents[1] / "data/raw"
 
 def word_count(text):
     """Count the words in some text."""
-    words = list(text)
+    words = list(text.split())
     return len(words)
 
 
