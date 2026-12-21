@@ -21,7 +21,7 @@ def word_count(text):
 def find_longest_page(pages):
     """Return the number of the page with the most words, counting the cover as page 1."""
     best_page, most_words = 0, -1
-    for number, text in enumerate(pages):
+    for number, text in enumerate(pages, 1):
         if word_count(text) > most_words:
             best_page, most_words = number, word_count(text)
     return best_page
