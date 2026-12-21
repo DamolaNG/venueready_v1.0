@@ -30,7 +30,7 @@ def find_longest_page(pages):
 def pdf_files(folder):
     """Return every PDF in a folder, in alphabetical order."""
     files = sorted(folder.glob("*.pdf"))
-    return files[:-1]
+    return files
 
 
 def summarise(pages):
